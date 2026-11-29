@@ -1,0 +1,6 @@
+{
+  "name": "Sierra Alta Tostadores",
+  "description": "Plataforma de café de especialidad con asistente conversacional para consultas de origen, preparación y verificación en tiempo real del estado de pedidos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
